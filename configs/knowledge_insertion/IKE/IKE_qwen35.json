@@ -1,0 +1,8 @@
+{
+  "top_k": 16,
+  "text_encoder": {
+    "model_name": "models/all-MiniLM-L6-v2",
+    "max_length": 512,
+    "normalize": true
+  }
+}

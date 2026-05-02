@@ -1,0 +1,21 @@
+{
+  "router_lr": 0.0001,
+  "replacement_lr": 1e-05,
+  "replacement_steps": 1,
+  "train_replacement": true,
+  "soft_weighting": false,
+  "general_weight": 1.0,
+  "locality_weight": 1.0,
+  "decision_threshold": 0.5,
+  "router_init_scale": 1.0,
+  "replacement_model_path": "models/InternVL3_5-1B-HF",
+  "replacement_trainable_patterns": [
+    "model\\.language_model\\.layers\\.27\\."
+  ],
+  "text_encoder": {
+    "model_name": "models/all-MiniLM-L6-v2",
+    "max_length": 512,
+    "normalize": true
+  },
+  "router_hidden_dim": 256
+}

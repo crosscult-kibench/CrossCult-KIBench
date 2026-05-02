@@ -1,0 +1,16 @@
+{
+  "router_model_path": "models/clip-vit-large-patch14",
+  "router_lr": 0.0001,
+  "replacement_model_path": "models/Qwen3.5-0.8B",
+  "replacement_lr": 1e-05,
+  "replacement_trainable_patterns": [
+    "model\\.language_model\\.layers\\.23\\."
+  ],
+  "train_epochs": 1,
+  "soft_weighting": false,
+  "decision_threshold": 0.5,
+  "replacement_weight": 1.0,
+  "general_cls_weight": 1.0,
+  "locality_cls_weight": 1.0,
+  "max_grad_norm": 1.0
+}

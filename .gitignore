@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Local release assets
+data/
+models/
+outputs/
+logs/
+runs/
+wandb/
+
+# Large artifacts and logs
+*.log
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store

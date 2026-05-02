@@ -1,0 +1,11 @@
+{
+  "learning_rate": 0.001,
+  "insert_steps": 20,
+  "batch_size": 1,
+  "weight_decay": 0.0,
+  "max_grad_norm": 100.0,
+  "trainable_patterns": [
+    "model\\.language_model\\.layers\\.31\\.self_attn\\.(q_proj|k_proj|v_proj|o_proj)\\.weight$",
+    "model\\.language_model\\.layers\\.31\\.mlp\\.(gate_proj|up_proj|down_proj)\\.weight$"
+  ]
+}

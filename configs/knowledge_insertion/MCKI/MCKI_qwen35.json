@@ -1,0 +1,10 @@
+{
+  "train_epochs": 1,
+  "route_dim": 1024,
+  "router_lr": 0.001,
+  "router_weight_decay": 0.0,
+  "router_logit_scale": 20.0,
+  "router_neg_weight": 1.0,
+  "router_cross_scenario_weight": 1.5,
+  "router_threshold_init": 0.5
+}

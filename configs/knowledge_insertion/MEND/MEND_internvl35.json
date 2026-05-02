@@ -1,0 +1,24 @@
+{
+  "meta_lr": 1e-06,
+  "insert_lr": 0.0001,
+  "insert_lr_lr": 0.0001,
+  "hidden_dim": null,
+  "n_hidden": 1,
+  "train_epochs": 1,
+  "normalize": true,
+  "one_sided": false,
+  "combine": true,
+  "x_only": false,
+  "delta_only": false,
+  "act": "relu",
+  "init": "id",
+  "rank": 1920,
+  "mlp_class": "IDMLP",
+  "shared": true,
+  "general_weight": 0.5,
+  "locality_weight": 0.5,
+  "max_grad_norm": 100.0,
+  "trainable_patterns": [
+    "model\\.language_model\\.layers\\.(33|34|35)\\.mlp\\.(up_proj|down_proj)\\.weight$"
+  ]
+}
