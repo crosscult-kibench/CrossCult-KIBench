@@ -109,7 +109,8 @@ Notes for bundled third-party sources:
 Notes for bundled generated images:
 
 - generated images: released by this benchmark under `CC BY-NC 4.0`
-- generated-image scenarios were produced with `Qwen-Image` from scenario-specific visual prompts during benchmark construction
+- for generated-image scenarios, `gpt-5.4-mini` expanded scenario metadata into image-generation prompts and `Qwen-Image` generated candidate images
+- `Gemini 3.1 Flash-Lite` drafted raw multilingual QA items from verified images and scenario metadata during benchmark case construction
 - benchmark curators selected or filtered candidate generated images and processed third-party images for benchmark readiness and scenario fit; these images should be treated as benchmark visual inputs, not as photographic evidence or representative depictions of real communities
 
 ### Reconstructable Sources
