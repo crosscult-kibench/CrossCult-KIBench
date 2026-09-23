@@ -269,6 +269,8 @@ python -m knowledge_insertion.cli.evaluate \
 
 ## Main Experiment Scripts
 
+Sequential evaluation scores all probes after the three insertions are complete. Each insertion step contributes one Generality probe in its own language, giving three Generality scores per chain. Final Overall averages Final Reliability, Final Generality, and Final Locality equally.
+
 Run one backbone-method pair:
 
 ```bash

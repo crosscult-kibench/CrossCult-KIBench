@@ -144,6 +144,7 @@ def _sequential_chain(raw_case: dict[str, Any]) -> SequentialInsertChain:
                 image=raw_case["generality"]["image"],
             )
             for question_index, question in enumerate(generality_questions, start=1)
+            if question["language"] == step["language"]
         ]
         steps.append(
             SequentialInsertStep(
