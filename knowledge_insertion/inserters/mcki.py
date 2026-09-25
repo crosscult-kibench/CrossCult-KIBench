@@ -1,4 +1,3 @@
-"""Canonical released MCKI implementation."""
 from __future__ import annotations
 
 import json

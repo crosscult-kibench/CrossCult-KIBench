@@ -303,3 +303,30 @@ Optional limits for smoke checks:
 - `MAX_EVAL_BATCHES`
 
 Full reproduction requires placing the external data and model checkpoints first.
+
+## GPT Judge
+
+The judge scores saved answers against their references without rerunning model generation. It uses `gpt-5.4-mini`, the benchmark's 0–10 semantic scoring rubric, no image input, disabled reasoning, and a 256-token output limit.
+
+Set the credentials for your Responses API endpoint in the shell:
+
+```bash
+export DMXAPI_API_KEY="<your-api-key>"
+export DMXAPI_BASE_URL="<your-api-base-url>"
+```
+
+From the repository root, run:
+
+```bash
+bash scripts/run_llm_evaluate.sh --input "outputs/knowledge_insertion/<run>/results.json"
+```
+
+The Python entry point can also be used in the activated environment:
+
+```bash
+python -m knowledge_insertion.cli.llm_evaluate --input "outputs/knowledge_insertion/<run>/results.json"
+```
+
+Replace `<run>` with your experiment directory. `--input` accepts one or more result files or directories to scan. Optional arguments include `--judge-model`, `--concurrency`, `--retries`, `--retry-wait`, and `--max-tokens`; use `--help` for defaults.
+
+Each input produces a sibling `llm_judge_gpt_5_4_mini/` directory containing `results.json` with scores and reasons, and `summary.json` with aggregate scores. The input file is unchanged. Existing completed outputs are skipped unless `--overwrite` is supplied. An unrecovered API or parsing error stops the run instead of assigning a score.
